@@ -1,0 +1,90 @@
+text,category,priority
+The server is down and our entire team cannot access the database. Major emergency!,Technical Issue,High
+The android mobile application crashes immediately on launch. It displays a black screen and exits.,Technical Issue,High
+CRITICAL: Database queries are timing out and returning 504 gateway errors. Production is blocked.,Technical Issue,High
+API endpoint /v1/checkout is returning 500 server errors for all incoming transactions.,Technical Issue,High
+"Our payment gateway integration is throwing SSL errors, blocking all client checkouts.",Technical Issue,High
+All services are offline. Customers cannot log in or make purchases. Please fix immediately.,Technical Issue,High
+The web interface freezes and becomes completely unresponsive when loading the analytics dashboard.,Technical Issue,High
+Data loss detected. Recent user records are disappearing from the synchronization pipeline.,Technical Issue,High
+"Webhook notifications are failing to trigger, causing our backend systems to fall out of sync.",Technical Issue,High
+Memory leak in the worker process is causing container restarts every ten minutes.,Technical Issue,High
+The export button is not working on the reports page. It throws an error on chrome.,Technical Issue,Medium
+Image upload fails when the file name contains spaces or special characters.,Technical Issue,Medium
+"The dark mode toggle is styling the side menu incorrectly, making text unreadable.",Technical Issue,Medium
+Search results are sorting by date incorrectly. Old items are appearing at the top.,Technical Issue,Medium
+The font on the dashboard is rendering blurry on Safari browsers on MacOS.,Technical Issue,Medium
+Email notification templates are displaying template placeholders like {{user.name}} instead of actual values.,Technical Issue,Medium
+Calendar widget does not display timezone conversions correctly for eastern time zone users.,Technical Issue,Medium
+Page layout is broken on mobile viewports. Content overflows horizontally.,Technical Issue,Medium
+Filters on the user table are cleared automatically when navigating between pages.,Technical Issue,Medium
+Double scrollbars appear on the settings modal when viewing from a desktop screensize.,Technical Issue,Medium
+Minor typo on the landing page in the second paragraph: 'recieve' should be 'receive'.,Technical Issue,Low
+The logo in the footer is slightly misaligned. It is shifted 5 pixels to the left.,Technical Issue,Low
+Favicon is missing from the admin dashboard page. Shows default browser icon.,Technical Issue,Low
+Tooltip on the info button is pointing in the wrong direction (should be top instead of bottom).,Technical Issue,Low
+Page transition animation is slightly laggy on older devices. Maybe optimize CSS transforms?,Technical Issue,Low
+I was double charged $299 on my credit card this morning. Please reverse the duplicate payment immediately.,Billing,High
+My subscription was cancelled unexpectedly even though my payment method is valid. Restore access immediately.,Billing,High
+Fraud alert: I see unauthorized transactions from your company on my bank statement. Investigate.,Billing,High
+Payment failed but the bank has deducted the money. My account still says unpaid. Urgently resolve.,Billing,High
+We cannot upgrade our team tier because the payment page crashes. We need these features today.,Billing,High
+Can you please refund our charge from last week? We forgot to cancel the trial subscription.,Billing,Medium
+I need to update my credit card info for billing but I cannot find the payment settings page.,Billing,Medium
+Please send us our invoices and tax receipts for the entire calendar year of 2025.,Billing,Medium
+My coupon code is not applying the 20% discount on checkout. It says code is invalid.,Billing,Medium
+Why did my monthly bill increase from $15 to $25? I was not notified of any price hike.,Billing,Medium
+We need to switch our billing details from credit card to ACH bank transfers.,Billing,Medium
+How do I apply a tax exemption certificate to our corporate account for future billing cycles?,Billing,Medium
+Can we change our billing cycle from monthly to annual to avail the discount?,Billing,Medium
+I see a pending charge that looks incorrect. Can you verify the details of my pending invoice?,Billing,Medium
+We were charged full price even though we downgraded to the free tier last week.,Billing,Medium
+Could you provide details about the payment methods you accept? Do you accept Apple Pay?,Billing,Low
+Requesting a demo of the enterprise billing dashboard and invoicing features.,Billing,Low
+Are there any volume discounts if we add more than 50 members to our subscription plan?,Billing,Low
+I wanted to know if you offer non-profit or student pricing for your services.,Billing,Low
+Is it possible to split the invoice billing across two different cost centers?,Billing,Low
+Urgently need access! I am locked out of my developer account due to 2FA device loss.,Account Access,High
+My account has been hacked. The password and recovery email were changed without my consent. Help!,Account Access,High
+I am not receiving the one-time verification password (OTP) to my registered mobile phone number.,Account Access,High
+"Our admin user was deactivated by mistake, and now we cannot manage team permissions.",Account Access,High
+Locked out of my vault. The master recovery key is returning authentication error.,Account Access,High
+We have a security breach. Please temporarily lock our entire team workspace access immediately.,Account Access,High
+I forgot my account password and the password reset link email is not arriving in my inbox.,Account Access,Medium
+How can I change the primary email address associated with my profile? The old one is deactivated.,Account Access,Medium
+I need to reset the multi-factor authentication (MFA) settings for my account to pair a new authenticator.,Account Access,Medium
+My login session expires too quickly. I have to log back in every hour. How can I extend this?,Account Access,Medium
+Our team needs to configure Single Sign-On (SSO) login using Okta. Please enable the feature.,Account Access,Medium
+"The system says my account is suspended due to inactivity, but I was active yesterday. Please reactivate.",Account Access,Medium
+We need to transfer ownership of the team account from our former manager to the new director.,Account Access,Medium
+I cannot login using the Google sign-in button. It displays an OAuth redirect error.,Account Access,Medium
+I want to delete my account and purge all my personal data. Please provide the account closure procedure.,Account Access,Medium
+Can we restrict team logins to specific IP addresses for security?,Account Access,Medium
+Where can I view the login history and active device sessions for my account?,Account Access,Low
+Can I have multiple email aliases linked to a single user account for notifications?,Account Access,Low
+I want to change my profile username. Can you tell me if this is allowed?,Account Access,Low
+Does your application support hardware security keys (like YubiKey) for account logins?,Account Access,Low
+What is your account password strength policy? Is there a minimum character limit?,Account Access,Low
+We need a custom enterprise SLA contract signed by your legal team by end of day or we cancel.,General Query,High
+Is your service GDPR and HIPAA compliant? We need documentation urgently for an audit.,General Query,High
+We are planning a massive product launch tomorrow and need to know the API rate limits immediately.,General Query,High
+Do you have a public API developer documentation available? I cannot find the link.,General Query,Medium
+Is there a desktop app version of your tool or is it web-based only?,General Query,Medium
+What are your customer support working hours during holidays and weekends?,General Query,Medium
+We need to schedule a product demo with your sales team for our executive board.,General Query,Medium
+Can we integrate your platform with Slack or Microsoft Teams for notifications?,General Query,Medium
+"Where is your server data hosted? Is it in the US, Europe, or Asia-Pacific region?",General Query,Medium
+Do you offer custom onboarding and training sessions for large enterprise teams?,General Query,Medium
+I want to check your privacy policy regarding data sharing with third-party LLMs.,General Query,Medium
+Are there plans to release a dark mode desktop application soon?,General Query,Medium
+Is your system compliant with SOC 2 Type II certifications?,General Query,Medium
+It would be great to have a feature where we can export charts directly as PNG/PDF.,General Query,Low
+Just wanted to say that your tool has saved our team hours of work. Keep up the good work!,General Query,Low
+Is there a community forum or Discord server where users can share tips?,General Query,Low
+Where can I read your product roadmap for the upcoming quarters of 2026?,General Query,Low
+Do you have a referral program or affiliate program for recommending clients?,General Query,Low
+Could you add support for markdown rendering in the ticket comments section?,General Query,Low
+Just submitting some positive feedback: the new UI updates look clean and fast.,General Query,Low
+Is there a limit on how many projects we can create on the free tier?,General Query,Low
+How do I sign up for the beta tester program to try experimental features?,General Query,Low
+Does the system support voice commands or keyboard shortcuts for navigation?,General Query,Low
